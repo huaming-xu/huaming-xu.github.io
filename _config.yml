@@ -26,7 +26,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Huaming Xu（徐华明）"
   avatar           : "images/profile.jpg"
-  bio              : "Welcome to my homepage! Let's learn and grow together."
+  bio              : "Let's learn and grow together!"
   location         : "Xi'an, China"
   employer         : "Xi'an Polytechnic University"
   pubmed           : 

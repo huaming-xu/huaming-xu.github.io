@@ -20,13 +20,22 @@ I am an undergraduate student at [Xi'an Polytechnic University](https://en.xpu.e
 
 ## 🎓 Education
 
-- **Northeastern University**, Shenyang, China<br>
-  Professional Master's Program in Control Engineering (Electronic Information)<br>
-  *Provisionally admitted via recommendation; not yet enrolled.*
-
-- **Xi'an Polytechnic University**, Xi'an, China<br>
-  Bachelor's Program in Intelligent Science and Technology, School of Computer Science<br>
-  *2023.09 – 2027.06 (expected).*
+<div class="education">
+  <div class="edu-item">
+    <div class="edu-main">
+      <strong class="edu-school">Northeastern University</strong>
+      <span class="edu-detail">Master's in Control Engineering · Provisionally admitted</span>
+    </div>
+    <span class="edu-year">2027.09– <span class="edu-expected">(expected)</span></span>
+  </div>
+  <div class="edu-item">
+    <div class="edu-main">
+      <strong class="edu-school">Xi'an Polytechnic University</strong>
+      <span class="edu-detail">Bachelor's in Intelligent Science and Technology</span>
+    </div>
+    <span class="edu-year">2023.09–2027.06 <span class="edu-expected">(expected)</span></span>
+  </div>
+</div>
 
 ---
 
@@ -66,8 +75,8 @@ I am an undergraduate student at [Xi'an Polytechnic University](https://en.xpu.e
 
 ## 🏆 Competitions
 
-- **2026.08** — **National Second Prize**, 17th China Students Service Outsourcing Innovation and Entrepreneurship Competition *(Team Leader)*
-- **2026.06** — **National Second Prize**, 17th Lanqiao Cup Competition *(Individual)*
+- **[2026.08]** **National Second Prize**, 17th China Students Service Outsourcing Innovation and Entrepreneurship Competition *(Team Leader)*
+- **[2026.06]** **National Second Prize**, 17th Lanqiao Cup Competition *(Individual)*
 
 ---
 
