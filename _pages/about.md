@@ -1,58 +1,86 @@
 ---
 permalink: /
 title: ""
-excerpt: ""
+excerpt: "Huaming Xu（徐华明） is an undergraduate at Xi'an Polytechnic University with research interests in computer vision, especially industrial anomaly detection, and has been provisionally admitted via recommendation to graduate study at Northeastern University, China."
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 <span class='anchor' id='about-me'></span>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. Suspendisse condimentum, libero vel tempus mattis, risus risus vulputate libero, elementum fermentum mi neque vel nisl. Maecenas facilisis maximus dignissim. Curabitur mattis vulputate dui, tincidunt varius libero luctus eu. Mauris mauris nulla, scelerisque eget massa id, tincidunt congue felis. Sed convallis tempor ipsum rhoncus viverra. Pellentesque nulla orci, accumsan volutpat fringilla vitae, maximus sit amet tortor. Aliquam ultricies odio ut volutpat scelerisque. Donec nisl nisl, porttitor vitae pharetra quis, fringilla sed mi. Fusce pretium dolor ut aliquam consequat. Cras volutpat, tellus accumsan mattis molestie, nisl lacus tempus massa, nec malesuada tortor leo vel quam. Aliquam vel ex consectetur, vehicula leo nec, efficitur eros. Donec convallis non urna quis feugiat.
+I am an undergraduate student at [Xi'an Polytechnic University](https://en.xpu.edu.cn/). I have been provisionally admitted to the master's program at [Northeastern University](https://english.neu.edu.cn/) via recommendation and plan to join the [State Key Laboratory of Synthetical Automation for Process Industries (SAPI)](https://www.sapi.neu.edu.cn/), under the supervision of [Gaochang Wu](https://gaochangwu.github.io/). My research interests lie in **computer vision**, with a particular focus on **industrial anomaly detection**.
 
-My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
+[Email](mailto:huamingxu96@163.com): huamingxu96@163.com / [GitHub](https://github.com/huaming-xu)
 
+---
 
-# 🔥 News
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+<span class='anchor' id='education'></span>
 
-# 📝 Publications 
+## 🎓 Education
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+- **Northeastern University**, Shenyang, China<br>
+  Professional Master's Program in Control Engineering (Electronic Information)<br>
+  *Provisionally admitted via recommendation; not yet enrolled.*
 
-[Deep Residual Learning for Image Recognition](https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf)
+- **Xi'an Polytechnic University**, Xi'an, China<br>
+  Bachelor's Program in Intelligent Science and Technology, School of Computer Science<br>
+  *2023.09 – 2027.06 (expected).*
 
-**Kaiming He**, Xiangyu Zhang, Shaoqing Ren, Jian Sun
+---
 
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-</div>
-</div>
+<span class='anchor' id='news'></span>
 
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
+## 🔥 News
 
-# 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- **[2026.09]** I was provisionally admitted to Northeastern University for master's studies via recommendation!
 
-# 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+---
 
-# 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
+<span class='anchor' id='publications'></span>
 
-# 💻 Internships
-- *2019.05 - 2020.02*, [Lorem](https://github.com/), China.
+## 📝 Publications (First Author / Student First Author)
+
+<!-- Add publications here when available. -->
+
+---
+
+<span class='anchor' id='preprints'></span>
+
+## 📌 Preprints (First Author / Student First Author)
+
+<!-- Add preprints here when available. -->
+
+---
+
+<span class='anchor' id='co-author-papers'></span>
+
+## 🤝 Co-author Papers
+
+<!-- Add co-authored papers here when available. -->
+
+---
+
+<span class='anchor' id='competitions'></span>
+
+## 🏆 Competitions
+
+- **2026.08** — **National Second Prize**, 17th China Students Service Outsourcing Innovation and Entrepreneurship Competition *(Team Leader)*
+- **2026.06** — **National Second Prize**, 17th Lanqiao Cup Competition *(Individual)*
+
+---
+
+<span class='anchor' id='awards'></span>
+
+## 🎖 Awards
+
+- 2025 National Scholarship of China
+
+---
+
+<span class='anchor' id='other-information'></span>
+
+## 💬 Other Information
+
+<!-- Add personal interests after the details are provided. -->

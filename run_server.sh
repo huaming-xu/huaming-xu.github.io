@@ -1,1 +1,5 @@
-bundle exec jekyll liveserve
+#!/usr/bin/env bash
+set -e
+
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
+exec bundle exec jekyll serve --livereload --host 127.0.0.1 "$@"

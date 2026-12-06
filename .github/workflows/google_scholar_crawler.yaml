@@ -1,9 +1,8 @@
 name: Get Citation Data
 
-on: 
- page_build: 
- schedule:
-  - cron:  '0 8 * * *'
+# Keep citation collection manual until a Google Scholar profile is configured.
+on:
+  workflow_dispatch:
 
 jobs:
   build:
