@@ -44,6 +44,7 @@ I am an undergraduate student at [Xi'an Polytechnic University](https://en.xpu.e
 ## 🔥 News
 
 - **[2026.09]** I was provisionally admitted to Northeastern University for master's studies via recommendation!
+- **[2025.12]** I received the National Scholarship of China!
 
 ---
 
@@ -82,9 +83,13 @@ I am an undergraduate student at [Xi'an Polytechnic University](https://en.xpu.e
 
 <span class='anchor' id='awards'></span>
 
-## 🎖 Awards
+## 🎖 Honors and Awards
 
-- 2025 National Scholarship of China
+<div class="honors">
+  <div class="honor-card">
+    <strong class="honor-title">2024–2025 National Scholarship of China</strong>
+  </div>
+</div>
 
 ---
 
