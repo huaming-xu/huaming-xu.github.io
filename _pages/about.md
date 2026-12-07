@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am an undergraduate student at [Xi'an Polytechnic University](https://en.xpu.edu.cn/). I have been provisionally admitted to the master's program at [Northeastern University](https://english.neu.edu.cn/) via recommendation and plan to join the [State Key Laboratory of Synthetical Automation for Process Industries (SAPI)](https://www.sapi.neu.edu.cn/), under the supervision of [Gaochang Wu](https://gaochangwu.github.io/). My research interests lie in **computer vision**, with a particular focus on **industrial anomaly detection**.
+I am an undergraduate student at [Xi'an Polytechnic University](https://en.xpu.edu.cn/). I have been provisionally admitted to the master's program at [Northeastern University](https://www.neu.edu.cn/) via recommendation and plan to join the [State Key Laboratory of Synthetical Automation for Process Industries (SAPI)](https://www.sapi.neu.edu.cn/), under the supervision of [Gaochang Wu](https://gaochangwu.github.io/). My research interests lie in **computer vision**, with a particular focus on **industrial anomaly detection**.
 
 [Email](mailto:huamingxu96@163.com): huamingxu96@163.com / [GitHub](https://github.com/huaming-xu)
 
