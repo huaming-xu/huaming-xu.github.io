@@ -58,7 +58,7 @@ I am an undergraduate student at [Xi'an Polytechnic University](https://en.xpu.e
 
 <span class='anchor' id='preprints'></span>
 
-## 📌 Preprints (First Author / Student First Author)
+## 📌 Preprints
 
 <!-- Add preprints here when available. -->
 
